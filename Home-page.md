@@ -1,0 +1,1 @@
+How to add a new version starting from 3.6
